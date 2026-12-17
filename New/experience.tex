@@ -3,7 +3,7 @@
         \textit{Philadelphia, PA}
 
         \textit{May 2025 – Present}}
-    \textbf{Full-stack Developer}
+    \textbf{IT Director} \textnormal{(Jan 2027 – Present)} \textnormal{$|$} \textbf{Full-stack Developer}
 
     \textit{The Triangle - Drexel University Student Newspaper}
 \end{twocolentry}
@@ -25,7 +25,7 @@
 
         \textit{Sep 2026 – Mar 2027}
     }
-    \textbf{Software Developer Co-op}
+    \textbf{Software Developer Co-op, Accounts \& Parties}
 
     \textit{Susquehanna International Group}
 \end{twocolentry}
@@ -34,9 +34,22 @@
 
 \begin{onecolentry}
     \begin{highlights}
-        \item 
+        \item Led replacement of a 15-year-old approvals tool with a C\#/Blazor dashboard for reviewing account and party requests, setting the UI standard adopted team-wide
+        \item Rewrote the underlying Oracle PL/SQL query with pagination and late materialization, cutting first-page load from 5.5 s to 0.15 s and two years of history ($\sim$33,000 requests) from 13–44 s to 0.7 s
+        \item Built a W-9/W-8 ingestion pipeline using OCR and LLMs that prefills $\sim$80\% of fields with a 0.39\% error rate, taking it from Python prototype to a C\# service now running in shadow mode; the team processes $\sim$1,000 forms a year
+        \item Designed a test-driven workflow for AI coding agents, with mutation testing on every change and independent AI review before a human sees the merge request
+        \item Built tooling to run 10+ coding agents in parallel, including a coordination bus and guardrails that hold risky database writes and force-pushes for human approval
     \end{highlights}
 \end{onecolentry}
+
+% Previous SIG bullets
+\begin{comment}
+        \item Led replacement of a 15-year-old legacy workflow dashboard for the Accounts \& Parties team with a C\# and Blazor app
+        \item Cut key dashboard query latency 250$\times$ ($\sim$50s $\to$ $\sim$200ms) through targeted indexing, query hints, and paging
+        \item Shipped request claiming, commenting, and send-back review flows; set the UI design standard adopted team-wide
+        \item Built the app via an agentic workflow gated by ratified plans, TDD, Stryker mutation testing, and adversarial review
+\end{comment}
+\vspace{0.11 cm}
 
 % ================== eMoney ================== 
 \begin{twocolentry}{
